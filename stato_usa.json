@@ -18,6 +18,7 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-23 21:00:52] \u2b06\ufe0f COIN: Riferimento aggiornato al rialzo a 97.82$",
     "[2026-12-23 19:18:11] \u2b06\ufe0f AMD: Riferimento aggiornato al rialzo a 478.08$",
     "[2026-12-23 19:18:11] \u2b06\ufe0f NVDA: Riferimento aggiornato al rialzo a 138.80$"
   ],
@@ -103,7 +104,7 @@
       "conferme": 0
     },
     "COIN": {
-      "riferimento": 96.98999786376953,
+      "riferimento": 97.81999969482422,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -113,5 +114,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 20:19:13"
+  "ultimo_aggiornamento": "2026-12-23 21:00:52"
 }
