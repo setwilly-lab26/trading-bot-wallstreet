@@ -17,10 +17,13 @@
     "META": 0.0,
     "COIN": 0.0
   },
-  "diario": [],
+  "diario": [
+    "[2026-12-23 19:18:11] \u2b06\ufe0f AMD: Riferimento aggiornato al rialzo a 478.08$",
+    "[2026-12-23 19:18:11] \u2b06\ufe0f NVDA: Riferimento aggiornato al rialzo a 138.80$"
+  ],
   "titoli": {
     "NVDA": {
-      "riferimento": 136.68789672851562,
+      "riferimento": 138.8011016845703,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -40,7 +43,7 @@
       "conferme": 0
     },
     "AMD": {
-      "riferimento": 474.2699890136719,
+      "riferimento": 478.0799865722656,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -110,5 +113,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 18:30:40"
+  "ultimo_aggiornamento": "2026-12-23 19:18:13"
 }
