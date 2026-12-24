@@ -18,13 +18,19 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-24 15:44:26] \u2b06\ufe0f COIN: Riferimento aggiornato al rialzo a 101.06$",
+    "[2026-12-24 15:44:26] \u2b06\ufe0f META: Riferimento aggiornato al rialzo a 743.01$",
+    "[2026-12-24 15:44:26] \u2b06\ufe0f AMZN: Riferimento aggiornato al rialzo a 274.44$",
+    "[2026-12-24 15:44:26] \u2b06\ufe0f MSFT: Riferimento aggiornato al rialzo a 464.79$",
+    "[2026-12-24 15:44:25] \u2b06\ufe0f AMD: Riferimento aggiornato al rialzo a 487.00$",
+    "[2026-12-24 15:44:25] \u2b06\ufe0f NVDA: Riferimento aggiornato al rialzo a 142.21$",
     "[2026-12-23 21:00:52] \u2b06\ufe0f COIN: Riferimento aggiornato al rialzo a 97.82$",
     "[2026-12-23 19:18:11] \u2b06\ufe0f AMD: Riferimento aggiornato al rialzo a 478.08$",
     "[2026-12-23 19:18:11] \u2b06\ufe0f NVDA: Riferimento aggiornato al rialzo a 138.80$"
   ],
   "titoli": {
     "NVDA": {
-      "riferimento": 138.8011016845703,
+      "riferimento": 142.2100067138672,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -44,7 +50,7 @@
       "conferme": 0
     },
     "AMD": {
-      "riferimento": 478.0799865722656,
+      "riferimento": 486.9999084472656,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -74,7 +80,7 @@
       "conferme": 0
     },
     "MSFT": {
-      "riferimento": 457.4649963378906,
+      "riferimento": 464.78839111328125,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -84,7 +90,7 @@
       "conferme": 0
     },
     "AMZN": {
-      "riferimento": 271.3399963378906,
+      "riferimento": 274.44000244140625,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -94,7 +100,7 @@
       "conferme": 0
     },
     "META": {
-      "riferimento": 729.7000122070312,
+      "riferimento": 743.0050048828125,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -104,7 +110,7 @@
       "conferme": 0
     },
     "COIN": {
-      "riferimento": 97.81999969482422,
+      "riferimento": 101.05999755859375,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -114,5 +120,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 21:42:41"
+  "ultimo_aggiornamento": "2026-12-24 15:44:26"
 }
