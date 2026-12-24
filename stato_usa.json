@@ -18,6 +18,8 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-24 16:31:17] \u2b06\ufe0f AAPL: Riferimento aggiornato al rialzo a 344.66$",
+    "[2026-12-24 16:31:16] \u2b06\ufe0f TSLA: Riferimento aggiornato al rialzo a 395.24$",
     "[2026-12-24 15:44:26] \u2b06\ufe0f COIN: Riferimento aggiornato al rialzo a 101.06$",
     "[2026-12-24 15:44:26] \u2b06\ufe0f META: Riferimento aggiornato al rialzo a 743.01$",
     "[2026-12-24 15:44:26] \u2b06\ufe0f AMZN: Riferimento aggiornato al rialzo a 274.44$",
@@ -40,7 +42,7 @@
       "conferme": 0
     },
     "TSLA": {
-      "riferimento": 391.95001220703125,
+      "riferimento": 395.239990234375,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -70,7 +72,7 @@
       "conferme": 0
     },
     "AAPL": {
-      "riferimento": 341.6499938964844,
+      "riferimento": 344.6603088378906,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -120,5 +122,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 15:44:26"
+  "ultimo_aggiornamento": "2026-12-24 16:31:17"
 }
