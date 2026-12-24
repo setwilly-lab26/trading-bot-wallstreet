@@ -107,9 +107,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 736.7899780273438,
+      "ultimo_check": 736.7899780273438,
       "conferme": 0
     },
     "COIN": {
@@ -123,5 +123,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 17:23:28"
+  "ultimo_aggiornamento": "2026-12-24 18:12:04"
 }
