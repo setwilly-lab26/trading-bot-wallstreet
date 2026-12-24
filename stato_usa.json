@@ -57,9 +57,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 479.70001220703125,
+      "ultimo_check": 479.70001220703125,
       "conferme": 0
     },
     "PLTR": {
@@ -123,5 +123,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 18:12:04"
+  "ultimo_aggiornamento": "2026-12-24 18:55:12"
 }
