@@ -37,9 +37,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 138.58999633789062,
+      "ultimo_check": 138.58999633789062,
       "conferme": 0
     },
     "TSLA": {
@@ -47,9 +47,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 381.9599914550781,
+      "ultimo_check": 381.9599914550781,
       "conferme": 0
     },
     "AMD": {
@@ -58,18 +58,18 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 479.70001220703125,
-      "ultimo_check": 481.1000061035156,
-      "conferme": 1
+      "estremo": 470.0299987792969,
+      "ultimo_check": 470.0299987792969,
+      "conferme": 0
     },
     "PLTR": {
       "riferimento": 207.35499572753906,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 205.38999938964844,
+      "ultimo_check": 205.38999938964844,
       "conferme": 0
     },
     "AAPL": {
@@ -108,8 +108,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 736.7899780273438,
-      "ultimo_check": 736.7899780273438,
+      "estremo": 726.3300170898438,
+      "ultimo_check": 726.3300170898438,
       "conferme": 0
     },
     "COIN": {
@@ -117,11 +117,11 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 97.1500015258789,
+      "ultimo_check": 97.1500015258789,
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 21:53:42"
+  "ultimo_aggiornamento": "2026-12-28 15:49:04"
 }
