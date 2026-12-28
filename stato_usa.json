@@ -43,10 +43,10 @@
       "livello": 1,
       "qta": 0.04278372404617325,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 138.58999633789062,
-      "ultimo_check": 140.10000610351562,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 141.26840209960938,
+      "ultimo_check": 141.26840209960938,
+      "conferme": 0
     },
     "TSLA": {
       "riferimento": 384.6499938964844,
@@ -129,5 +129,5 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 19:54:31"
+  "ultimo_aggiornamento": "2026-12-28 20:42:37"
 }
