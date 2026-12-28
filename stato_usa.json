@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 174.0,
+  "saldo_dollari": 168.0,
   "cassetto_tasse": 0.0,
   "cassetto_recupero": 0.0,
   "cassetto_reinvestito": 0.0,
@@ -18,6 +18,7 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-28 18:21:52] \ud83d\udcc9 1\u00b0 ACQUISTO PLTR: Spesi 6.00$ a 206.51$ | Cassa: 168.00$",
     "[2026-12-28 17:29:20] \ud83d\udcc9 1\u00b0 ACQUISTO NVDA: Spesi 6.00$ a 140.10$ | Cassa: 174.00$",
     "[2026-12-24 17:23:28] \u2b06\ufe0f COIN: Riferimento aggiornato al rialzo a 102.36$",
     "[2026-12-24 16:31:17] \u2b06\ufe0f AAPL: Riferimento aggiornato al rialzo a 344.66$",
@@ -64,14 +65,14 @@
       "conferme": 1
     },
     "PLTR": {
-      "riferimento": 207.35499572753906,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 206.51499938964844,
+      "livello": 1,
+      "qta": 0.02902452614926356,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 205.38999938964844,
-      "ultimo_check": 206.39999389648438,
-      "conferme": 1
+      "ultimo_check": 206.51499938964844,
+      "conferme": 2
     },
     "AAPL": {
       "riferimento": 344.6603088378906,
@@ -110,8 +111,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 725.969970703125,
-      "ultimo_check": 725.969970703125,
-      "conferme": 0
+      "ultimo_check": 728.97998046875,
+      "conferme": 1
     },
     "COIN": {
       "riferimento": 102.36000061035156,
@@ -120,9 +121,9 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 97.12000274658203,
-      "ultimo_check": 97.12000274658203,
-      "conferme": 0
+      "ultimo_check": 97.52999877929688,
+      "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 17:29:21"
+  "ultimo_aggiornamento": "2026-12-28 18:21:53"
 }
