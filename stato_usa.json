@@ -44,8 +44,8 @@
       "qta": 0.04278372404617325,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 141.26840209960938,
-      "ultimo_check": 141.26840209960938,
+      "estremo": 142.0749969482422,
+      "ultimo_check": 142.0749969482422,
       "conferme": 0
     },
     "TSLA": {
@@ -63,10 +63,10 @@
       "livello": 1,
       "qta": 0.012619890325121307,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 470.0299987792969,
-      "ultimo_check": 474.9645080566406,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 479.57501220703125,
+      "ultimo_check": 479.57501220703125,
+      "conferme": 0
     },
     "PLTR": {
       "riferimento": 206.51499938964844,
@@ -129,5 +129,5 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 20:42:37"
+  "ultimo_aggiornamento": "2026-12-28 21:22:34"
 }
