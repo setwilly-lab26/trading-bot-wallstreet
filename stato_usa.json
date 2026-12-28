@@ -39,8 +39,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 138.58999633789062,
-      "ultimo_check": 138.58999633789062,
-      "conferme": 0
+      "ultimo_check": 139.7899932861328,
+      "conferme": 1
     },
     "TSLA": {
       "riferimento": 395.239990234375,
@@ -59,8 +59,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 470.0299987792969,
-      "ultimo_check": 470.0299987792969,
-      "conferme": 0
+      "ultimo_check": 473.8599853515625,
+      "conferme": 1
     },
     "PLTR": {
       "riferimento": 207.35499572753906,
@@ -69,8 +69,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 205.38999938964844,
-      "ultimo_check": 205.38999938964844,
-      "conferme": 0
+      "ultimo_check": 206.39999389648438,
+      "conferme": 1
     },
     "AAPL": {
       "riferimento": 344.6603088378906,
@@ -109,8 +109,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 726.3300170898438,
-      "ultimo_check": 726.3300170898438,
-      "conferme": 0
+      "ultimo_check": 728.4000244140625,
+      "conferme": 1
     },
     "COIN": {
       "riferimento": 102.36000061035156,
@@ -119,9 +119,9 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 97.1500015258789,
-      "ultimo_check": 97.1500015258789,
-      "conferme": 0
+      "ultimo_check": 98.69999694824219,
+      "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 15:49:04"
+  "ultimo_aggiornamento": "2026-12-28 16:34:38"
 }
