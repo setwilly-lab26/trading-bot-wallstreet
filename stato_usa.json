@@ -45,18 +45,18 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 142.0749969482422,
-      "ultimo_check": 142.0749969482422,
-      "conferme": 0
+      "ultimo_check": 141.64999389648438,
+      "conferme": 1
     },
     "TSLA": {
       "riferimento": 384.6499938964844,
       "livello": 1,
       "qta": 0.015582997777488809,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 381.9599914550781,
-      "ultimo_check": 384.6499938964844,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 387.7250061035156,
+      "ultimo_check": 387.7250061035156,
+      "conferme": 0
     },
     "AMD": {
       "riferimento": 474.9645080566406,
@@ -64,8 +64,8 @@
       "qta": 0.012619890325121307,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 479.57501220703125,
-      "ultimo_check": 479.57501220703125,
+      "estremo": 480.0799865722656,
+      "ultimo_check": 480.0799865722656,
       "conferme": 0
     },
     "PLTR": {
@@ -73,10 +73,10 @@
       "livello": 1,
       "qta": 0.02902452614926356,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 205.38999938964844,
-      "ultimo_check": 206.51499938964844,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 208.13999938964844,
+      "ultimo_check": 208.13999938964844,
+      "conferme": 0
     },
     "AAPL": {
       "riferimento": 344.6603088378906,
@@ -129,5 +129,5 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 21:22:34"
+  "ultimo_aggiornamento": "2026-12-29 15:44:19"
 }
