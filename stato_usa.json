@@ -1,14 +1,14 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 150.0565032641824,
-  "cassetto_tasse": 0.029400000000000003,
-  "cassetto_recupero": 0.027200000000000002,
-  "cassetto_reinvestito": 0.056503264182409904,
-  "op_chiuse": 3,
+  "saldo_dollari": 150.07374950631083,
+  "cassetto_tasse": 0.038400000000000004,
+  "cassetto_recupero": 0.035500000000000004,
+  "cassetto_reinvestito": 0.07374950631085406,
+  "op_chiuse": 4,
   "profitti_titolo": {
     "NVDA": 0.03528999132133315,
-    "TSLA": 0.0,
+    "TSLA": 0.03454624212844415,
     "AMD": 0.04152995733053899,
     "PLTR": 0.03628331553053776,
     "AAPL": 0.0,
@@ -18,6 +18,10 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-30 15:47:21] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO META: Mediato a 716.44$ (Nuovo P.Medio: 722.98$)",
+    "[2026-12-30 15:47:21] \u2b06\ufe0f PLTR: Riferimento aggiornato al rialzo a 214.84$",
+    "[2026-12-30 15:47:21] \u2b06\ufe0f AMD: Riferimento aggiornato al rialzo a 484.70$",
+    "[2026-12-30 15:47:21] \ud83d\udcc8 VENDITA TSLA [1/3]: Profitto +0.035$ (Tasse 26%: 0.009$ | Rec: 0.008$ | Reinv: 0.017$)",
     "[2026-12-29 20:46:59] \ud83d\udcc9 1\u00b0 ACQUISTO MSFT: Spesi 6.00$ a 461.12$ | Cassa: 150.06$",
     "[2026-12-29 19:56:18] \ud83d\udcc8 VENDITA PLTR [1/3]: Profitto +0.036$ (Tasse 26%: 0.009$ | Rec: 0.009$ | Reinv: 0.018$)",
     "[2026-12-29 19:04:21] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO COIN: Mediato a 95.36$ (Nuovo P.Medio: 96.51$)",
@@ -49,22 +53,22 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 139.7550048828125,
-      "ultimo_check": 139.7550048828125,
+      "estremo": 137.91000366210938,
+      "ultimo_check": 137.91000366210938,
       "conferme": 0
     },
     "TSLA": {
-      "riferimento": 384.6499938964844,
-      "livello": 1,
-      "qta": 0.015582997777488809,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 387.63958740234375,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 387.7250061035156,
       "ultimo_check": 383.6000061035156,
       "conferme": 5
     },
     "AMD": {
-      "riferimento": 479.2099914550781,
+      "riferimento": 484.70001220703125,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -74,7 +78,7 @@
       "conferme": 2
     },
     "PLTR": {
-      "riferimento": 208.17999267578125,
+      "riferimento": 214.83999633789062,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -114,10 +118,10 @@
       "conferme": 0
     },
     "META": {
-      "riferimento": 729.6500244140625,
-      "livello": 1,
-      "qta": 0.008214897278751434,
-      "spesa": 6.0,
+      "riferimento": 722.9846766999797,
+      "livello": 2,
+      "qta": 0.0165812642872578,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 725.969970703125,
       "ultimo_check": 729.6500244140625,
@@ -134,5 +138,5 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-29 21:29:37"
+  "ultimo_aggiornamento": "2026-12-30 15:47:21"
 }
