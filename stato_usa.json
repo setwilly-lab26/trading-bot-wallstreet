@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 150.07374950631083,
+  "saldo_dollari": 138.07374950631083,
   "cassetto_tasse": 0.038400000000000004,
   "cassetto_recupero": 0.035500000000000004,
   "cassetto_reinvestito": 0.07374950631085406,
@@ -18,6 +18,8 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-30 17:26:46] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO COIN: Mediato a 94.72$ (Nuovo P.Medio: 95.91$)",
+    "[2026-12-30 17:26:46] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO META: Mediato a 708.64$ (Nuovo P.Medio: 718.14$)",
     "[2026-12-30 15:47:21] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO META: Mediato a 716.44$ (Nuovo P.Medio: 722.98$)",
     "[2026-12-30 15:47:21] \u2b06\ufe0f PLTR: Riferimento aggiornato al rialzo a 214.84$",
     "[2026-12-30 15:47:21] \u2b06\ufe0f AMD: Riferimento aggiornato al rialzo a 484.70$",
@@ -53,8 +55,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 137.7899932861328,
-      "ultimo_check": 137.7899932861328,
+      "estremo": 137.0399932861328,
+      "ultimo_check": 137.0399932861328,
       "conferme": 0
     },
     "TSLA": {
@@ -62,10 +64,10 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 387.7250061035156,
-      "ultimo_check": 383.6000061035156,
-      "conferme": 5
+      "in_caccia": true,
+      "estremo": 384.69500732421875,
+      "ultimo_check": 384.69500732421875,
+      "conferme": 0
     },
     "AMD": {
       "riferimento": 484.70001220703125,
@@ -73,8 +75,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 480.239990234375,
-      "ultimo_check": 480.239990234375,
+      "estremo": 475.75,
+      "ultimo_check": 475.75,
       "conferme": 0
     },
     "PLTR": {
@@ -82,10 +84,10 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 209.3699951171875,
-      "ultimo_check": 207.8000030517578,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 212.6300048828125,
+      "ultimo_check": 212.6300048828125,
+      "conferme": 0
     },
     "AAPL": {
       "riferimento": 344.6603088378906,
@@ -93,8 +95,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 341.31500244140625,
-      "ultimo_check": 341.31500244140625,
+      "estremo": 339.875,
+      "ultimo_check": 339.875,
       "conferme": 0
     },
     "MSFT": {
@@ -104,8 +106,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 464.864990234375,
-      "ultimo_check": 464.864990234375,
-      "conferme": 0
+      "ultimo_check": 462.6400146484375,
+      "conferme": 1
     },
     "AMZN": {
       "riferimento": 274.44000244140625,
@@ -118,25 +120,25 @@
       "conferme": 0
     },
     "META": {
-      "riferimento": 722.9846766999797,
-      "livello": 2,
-      "qta": 0.0165812642872578,
-      "spesa": 12.0,
+      "riferimento": 718.1390280161295,
+      "livello": 3,
+      "qta": 0.025039719745737203,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 725.969970703125,
       "ultimo_check": 729.6500244140625,
       "conferme": 2
     },
     "COIN": {
-      "riferimento": 96.5133792525442,
-      "livello": 2,
-      "qta": 0.12421075806113153,
-      "spesa": 12.0,
+      "riferimento": 95.90808837224432,
+      "livello": 3,
+      "qta": 0.187492007245595,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 97.12000274658203,
       "ultimo_check": 97.69499969482422,
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 16:34:54"
+  "ultimo_aggiornamento": "2026-12-30 17:26:46"
 }
