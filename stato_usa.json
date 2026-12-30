@@ -76,8 +76,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 475.75,
-      "ultimo_check": 475.75,
-      "conferme": 0
+      "ultimo_check": 477.739990234375,
+      "conferme": 1
     },
     "PLTR": {
       "riferimento": 214.83999633789062,
@@ -140,5 +140,5 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 17:26:46"
+  "ultimo_aggiornamento": "2026-12-30 18:16:44"
 }
