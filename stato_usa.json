@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 108.07374950631083,
+  "saldo_dollari": 102.07374950631083,
   "cassetto_tasse": 0.038400000000000004,
   "cassetto_recupero": 0.035500000000000004,
   "cassetto_reinvestito": 0.07374950631085406,
@@ -18,6 +18,7 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-31 21:14:03] \ud83d\udcc9 1\u00b0 ACQUISTO AMD: Spesi 6.00$ a 465.45$ | Cassa: 102.07$",
     "[2026-12-31 20:30:41] \ud83d\udcc9 1\u00b0 ACQUISTO AAPL: Spesi 6.00$ a 336.59$ | Cassa: 108.07$",
     "[2026-12-31 19:47:45] \ud83d\udcc9 1\u00b0 ACQUISTO AMZN: Spesi 6.00$ a 268.63$ | Cassa: 114.07$",
     "[2026-12-31 17:27:27] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO PLTR: Mediato a 209.02$ (Nuovo P.Medio: 211.05$)",
@@ -61,8 +62,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 134.0500030517578,
-      "ultimo_check": 134.0500030517578,
-      "conferme": 0
+      "ultimo_check": 134.85499572753906,
+      "conferme": 1
     },
     "TSLA": {
       "riferimento": 388.0168151855469,
@@ -75,14 +76,14 @@
       "conferme": 2
     },
     "AMD": {
-      "riferimento": 484.70001220703125,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 465.45001220703125,
+      "livello": 1,
+      "qta": 0.012877859797614272,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 461.4100036621094,
-      "ultimo_check": 462.6700134277344,
-      "conferme": 1
+      "ultimo_check": 465.45001220703125,
+      "conferme": 2
     },
     "PLTR": {
       "riferimento": 211.04518855723498,
@@ -145,5 +146,5 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 20:30:41"
+  "ultimo_aggiornamento": "2026-12-31 21:14:04"
 }
