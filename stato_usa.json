@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 138.07374950631083,
+  "saldo_dollari": 126.07374950631083,
   "cassetto_tasse": 0.038400000000000004,
   "cassetto_recupero": 0.035500000000000004,
   "cassetto_reinvestito": 0.07374950631085406,
@@ -18,6 +18,8 @@
     "COIN": 0.0
   },
   "diario": [
+    "[2026-12-31 15:47:18] \ud83d\udcc9 1\u00b0 ACQUISTO PLTR: Spesi 6.00$ a 213.11$ | Cassa: 126.07$",
+    "[2026-12-31 15:47:18] \ud83d\udcc9 1\u00b0 ACQUISTO TSLA: Spesi 6.00$ a 388.02$ | Cassa: 132.07$",
     "[2026-12-30 17:26:46] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO COIN: Mediato a 94.72$ (Nuovo P.Medio: 95.91$)",
     "[2026-12-30 17:26:46] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO META: Mediato a 708.64$ (Nuovo P.Medio: 718.14$)",
     "[2026-12-30 15:47:21] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO META: Mediato a 716.44$ (Nuovo P.Medio: 722.98$)",
@@ -60,14 +62,14 @@
       "conferme": 1
     },
     "TSLA": {
-      "riferimento": 387.63958740234375,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 388.0168151855469,
+      "livello": 1,
+      "qta": 0.015447784130524632,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 382.67999267578125,
-      "ultimo_check": 386.0,
-      "conferme": 1
+      "ultimo_check": 388.0168151855469,
+      "conferme": 2
     },
     "AMD": {
       "riferimento": 484.70001220703125,
@@ -75,19 +77,19 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 469.75,
-      "ultimo_check": 473.2900085449219,
-      "conferme": 1
+      "estremo": 465.7749938964844,
+      "ultimo_check": 465.7749938964844,
+      "conferme": 0
     },
     "PLTR": {
-      "riferimento": 214.83999633789062,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 213.11000061035156,
+      "livello": 1,
+      "qta": 0.02812631966042446,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 208.6999969482422,
-      "ultimo_check": 211.47129821777344,
-      "conferme": 1
+      "ultimo_check": 213.11000061035156,
+      "conferme": 2
     },
     "AAPL": {
       "riferimento": 344.6603088378906,
@@ -95,9 +97,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 338.4800109863281,
-      "ultimo_check": 339.2650146484375,
-      "conferme": 1
+      "estremo": 337.3800048828125,
+      "ultimo_check": 337.3800048828125,
+      "conferme": 0
     },
     "MSFT": {
       "riferimento": 461.1199951171875,
@@ -115,9 +117,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 270.1600036621094,
-      "ultimo_check": 271.4775085449219,
-      "conferme": 1
+      "estremo": 269.17999267578125,
+      "ultimo_check": 269.17999267578125,
+      "conferme": 0
     },
     "META": {
       "riferimento": 718.1390280161295,
@@ -134,11 +136,11 @@
       "livello": 3,
       "qta": 0.187492007245595,
       "spesa": 18.0,
-      "in_caccia": false,
-      "estremo": 97.12000274658203,
-      "ultimo_check": 97.69499969482422,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 97.69000244140625,
+      "ultimo_check": 97.69000244140625,
+      "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 21:27:23"
+  "ultimo_aggiornamento": "2026-12-31 15:47:19"
 }
