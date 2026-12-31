@@ -58,8 +58,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 134.97999572753906,
-      "ultimo_check": 134.97999572753906,
+      "estremo": 134.625,
+      "ultimo_check": 134.625,
       "conferme": 0
     },
     "TSLA": {
@@ -78,8 +78,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 462.2950134277344,
-      "ultimo_check": 462.2950134277344,
+      "estremo": 461.4100036621094,
+      "ultimo_check": 461.4100036621094,
       "conferme": 0
     },
     "PLTR": {
@@ -98,8 +98,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 336.18499755859375,
-      "ultimo_check": 336.18499755859375,
+      "estremo": 336.0799865722656,
+      "ultimo_check": 336.0799865722656,
       "conferme": 0
     },
     "MSFT": {
@@ -109,8 +109,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 464.864990234375,
-      "ultimo_check": 455.9849853515625,
-      "conferme": 6
+      "ultimo_check": 454.1099853515625,
+      "conferme": 7
     },
     "AMZN": {
       "riferimento": 274.44000244140625,
@@ -118,8 +118,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 268.32000732421875,
-      "ultimo_check": 268.32000732421875,
+      "estremo": 267.8699951171875,
+      "ultimo_check": 267.8699951171875,
       "conferme": 0
     },
     "META": {
@@ -139,9 +139,9 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 97.69000244140625,
-      "ultimo_check": 94.75,
-      "conferme": 2
+      "ultimo_check": 94.12000274658203,
+      "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 17:27:28"
+  "ultimo_aggiornamento": "2026-12-31 18:18:52"
 }
